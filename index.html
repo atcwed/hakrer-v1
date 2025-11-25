@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador Hacker • Matrix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="ui">
+    <header>
+      <h1>Hacker Matrix — Simulador</h1>
+      <div class="meta">Versión 1.0 • Simulado • Para edición/entrenamiento</div>
+    </header>
+
+    <main>
+      <section class="left">
+        <div class="panel card">
+          <div class="panel-title">Terminal</div>
+          <div id="terminal" class="terminal" aria-live="polite"></div>
+          <div class="cmdrow">
+            <input id="cmdInput" placeholder="Escribe comando (help)" autocomplete="off">
+            <button id="runBtn">Ejecutar</button>
+          </div>
+        </div>
+
+        <div class="panel card small">
+          <div class="panel-title">Comandos rápidos</div>
+          <div class="quick">
+            <button class="quick-btn" data-cmd="help">help</button>
+            <button class="quick-btn" data-cmd="sysinfo">sysinfo</button>
+            <button class="quick-btn" data-cmd="scan">scan</button>
+            <button class="quick-btn" data-cmd="brute">brute</button>
+            <button class="quick-btn" data-cmd="crypto">crypto</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="panel card">
+          <div class="panel-title">Dispositivo</div>
+          <div class="info"><strong>UA:</strong> <span id="ua"></span></div>
+          <div class="info"><strong>Pantalla:</strong> <span id="screen"></span></div>
+          <div class="info"><strong>Idioma:</strong> <span id="lang"></span></div>
+          <div class="info"><strong>Conexión:</strong> <span id="net"></span></div>
+          <div class="info"><strong>Batería:</strong> <span id="bat">N/D</span></div>
+        </div>
+
+        <div class="panel card">
+          <div class="panel-title">Estado / Puntaje</div>
+          <div class="info">Puntos: <span id="points">0</span></div>
+          <div class="info">Último comando: <span id="last">—</span></div>
+        </div>
+
+        <div class="panel card small">
+          <div class="panel-title">Ayuda rápida</div>
+          <div class="muted small">Escribe <code>help</code> para ver la lista completa de comandos (simulados).</div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="muted">Simulación educativa — no realizar actividades ilegales.</footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
